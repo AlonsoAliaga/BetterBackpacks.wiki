@@ -10,6 +10,8 @@ BetterBackpacksAPI can be used to make some checks easily.
 + Create backpack with custom texture, tier and displayname.
 ### `boolean openUniqueBackpacksGUI(Player player)`
 + Open unique backpacks GUI for player. Returns false if not success.
+### `boolean isBackpackItem(@Nonnull ItemStack itemStack)`
++ Check if item is valid backpack.
 
 ### Available events
 ### `BackpackCraftEvent`
