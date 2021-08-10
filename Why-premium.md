@@ -1,0 +1,14 @@
+# Why premium?
+**[BetterBackpacks](https://www.spigotmc.org/resources/82993/)** has been actively developed by me since August 2020 with more than 1400 downloads in spigot. This is due to I tried my best to make it the best option for backpacks system in spigot. I decided to make it because I couldn't find any plugin that worked and had all features a I wanted which included a way to carry liquids with you (inspired in the well-known mod for backpacks). When I decided to create this plugin I added as many option as I thought would be useful in servers, after the first release some people suggestions were implemented making this plugin unique in its kind, features that makes this plugin unique includes liquid storage, unique backpacks (to easily reward your players on events), custom permissions, recipes a DeveloperAPI.
+
+I developed my first plugin almost 4 years ago, since then I have been actively acquiring new knowledge to be able to apply it to new plugins/systems. **Why did I wait so many years to release public plugins?** Because I didn't feel I was ready to make a .jar file that could be used by everyone; However, some months ago I decided it was time to make it. I started releasing new public plugins which I considered were necessary as alternative to many **free/premium plugins** that were abandoned by developers and I'm happy to say I believe I did a good job. Reading messages from people who are grateful for the plugins I coded **makes** me really happy and makes me want to keep doing it.
+
+## **So, why premium then?**
+Well, I'm not only a plugin developer, I'm a dentistry student too (yes, nothing related to computers), I'm also a son, I'm a brother, I'm a person who wants to spend time playing with friends, watching TV, etc. And that's exactly why I decided to make a premium version with some additional features, in addition, I had already planned to start releasing premium plugins one day and that day finally came (again).
+This premium version has some additional features that were requested by users, plus some features I consider would be an amazing addition to your SMP server, but they required the recode of a big part of the code (the main backpack system) which of course required hours of coding. Even though I enjoy releasing free plugins, the time spent for some complex systems can be really exhausting. Maintaining more than **20 plugins** alone _(I'm the only developer)_ is not that easy. That's why I decided to release this premium version as a way to motivate my self to keep working.
+
+If you want to support my work, if you enjoyed my plugins, please consider supporting me by purchasing **[BetterBackpacks Pro](https://www.spigotmc.org/resources/X/)** or donating through **[paypal](http://paypal.me/AlonsoAliaga)**.
+
+🔰 To be fair with buyers, only verified members in my discord can receive support for premium plugins. Do not insist.
+
+**Atte.** AlonsoAliaga
