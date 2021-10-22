@@ -22,6 +22,11 @@ Returns if itemstack is a skin item or not. This ignores corrupted skins.
 Creates a skin item with selected displayname, lore, texture and rename.
 ## ItemStack createSkinItem(@Nonnull String displayName, @Nullable List<String> lore, @Nonnull String texture, @Nullable String rename, boolean strict, @Nonnull String permission, @Nonnull String cannotApplyPermission) (🔰 PREMIUM ONLY)
 Creates a skin item with selected displayname, lore, texture, rename, strict behavior, permission and no permission to apply message. This method is specially to create skin items with "strict" category which asks the player to HAVE the permission to apply the upgrade.
+## boolean isPluginItem(ItemStack itemStack) (🔰 PREMIUM ONLY)
+Returns if the item provided is an item created by BetterBackpacks plugin.
+## @Nullable ItemType getPluginItemType(ItemStack itemStack) (🔰 PREMIUM ONLY)
+Returns the type of the item provided. Can be null if it's not a BetterPackpack plugin item.\
+Can be ItemType.BACKPACK, ItemType.SKIN or ItemType.UPGRADE.
 ## boolean isPremium()
 Returns if plugin is Pro version or Free version.
 
