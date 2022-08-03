@@ -55,3 +55,5 @@ To test this feature make sure you are using Fabric and the mod is installed.
    Press Key X. **A portable crafting table will be opened!**
 # Usage (For your players)
 Your players must join with the mod installed to the server and after enabling the shortcuts in the menu `/betterbackpacks shortcuts` or `/bbp shortcuts` they will be able to use **Key R** to open backpacks if a backpack is in slot 9 or **Key X** to open portable crafting table if backpack in slot 9 has crafting table upgrade.
+
+## :warning: You can also test this feature in our test server! `IP: plugins.alonsoaliaga.com`
