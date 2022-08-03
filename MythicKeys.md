@@ -1,13 +1,14 @@
 ![](https://i.imgur.com/Ca8rnyY.png)
 # What are the requirements?
 These are mandatory requirements, if one of them is missing, feature will **NOT work**.
-Server requirements:
+
+**Server requirements:**
 - Version 1.17 or newer.
 - MythicKeys plugin installed.
 - BetterBackpacks Pro version 1.3-BETA-PRO or newer.\
   _(Free version is not and will never be supported. This is a Pro exclusive feature.)_
 
-Clients/players requirements:
+**Clients/players requirements:**
 - Fabric version 1.17 or newer.
 - MythicKeys mod installed.
 # What it is?
@@ -65,9 +66,9 @@ _Free version is not and will never be supported. This is a **Pro exclusive** fe
 - Download 1.2.2-1.17 version of the MythicKeys mod from [Github releases](https://github.com/ASangarin/MythicKeys/releases/tag/1.17-1.2.2).
 
 # Setup
-BetterBackpacksPro has a command to make the setup process easier for server owners.
+BetterBackpacksPro has a command to make the setup process easier for server owners.\
 After making sure you meet all requirements from [#What are the requirements?](https://github.com/AlonsoAliaga/BetterBackpacks/wiki/MythicKeys/_edit#what-are-the-requirements) section follow step below:
-1) Use in console the command `/betterbackpacks setupmythickeys`.
+1) Use in console the command `/betterbackpacks setupmythickeys`.\
    This will add required data for MythicKeys plugin and remove default values which are not used.
 # Testing (As server owner)
 To test this feature make sure you are using Fabric and the mod is installed.
