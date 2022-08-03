@@ -2,15 +2,16 @@
 # What are the requirements?
 These are mandatory requirements, if one of them is missing, feature will **NOT work**.
 Server requirements:
-- Version 1.16 or newer.
+- Version 1.17 or newer.
 - MythicKeys plugin installed.
-- BetterBackpacks Pro version 1.3-BETA-PRO or newer. _(Free version is not and will never be supported)_
+- BetterBackpacks Pro version 1.3-BETA-PRO or newer.\
+  _(Free version is not and will never be supported. This is a Pro exclusive feature.)_
 
 Clients/players requirements:
-- Fabric version 1.16 or newer.
+- Fabric version 1.17 or newer.
 - MythicKeys mod installed.
 # What it is?
-MythicKeys is a plugin and fabric mod that allows 1.16+ servers to detect when 1.16+ players press an specific key of the keyboard.\
+MythicKeys is a plugin and fabric mod that allows 1.17+ servers to detect when 1.17+ players press an specific key of the keyboard.\
 This allows developers create interesting systems by binding keys to actions in plugins, which makes interaction easier and giving a more inmersive sensation to players.
 ### Is this safe?
 It should be safe, this is how system works:
@@ -33,9 +34,36 @@ What about "default" ones? Well, these are keys from base minecraft, E for "inve
    No need to worry about having the game opened while using web browsers, only in-game keys are registered.
 
 # Installation
-Instalation is very simple and depends on your client version or server version.\
+Instalation is very simple and depends on your client version and server version.\
 
-**Under construction! Waiting for developer's response.**
+:warning: :warning: :warning: **Under construction! Waiting for developer's response.** :warning: :warning: :warning:\
+\
+:warning: **You need latest version of BetterBackpacksPro. (1.3-BETA-PRO or newer)**\
+_Free version is not and will never be supported. This is a **Pro exclusive** feature._
+### **Version 1.19.1:** 🔔
+**Server 1.19.1:**
+- Download latest MythicKeys plugin version from [SpigotMC](www.spigotmc.org/resources/98893/history).
+
+**Client 1.19.1:**
+- Download and install Fabric and FabricAPI (I recommend using [CurseForge desktop](https://download.curseforge.com/#download-options)).
+- Download latest version of the MythicKeys mod from [Github releases](https://github.com/ASangarin/MythicKeys/releases).
+
+### **Version 1.18.2:** 🔔
+**Server 1.18.2:**
+- Download 1.4.1 MythicKeys plugin version from [SpigotMC](https://www.spigotmc.org/resources/98893/download?version=446910).
+
+**Client 1.18.2:**
+- Download and install Fabric and FabricAPI (I recommend using [CurseForge desktop](https://download.curseforge.com/#download-options)).
+- Download 1.2.2-1.18.2 version of the MythicKeys mod from [Github releases](https://github.com/ASangarin/MythicKeys/releases/tag/1.18.2-1.2.2).
+
+### **Version 1.17.1:** 🔔
+**Server 1.17.1:**
+- Download 1.4.1 MythicKeys plugin version from [SpigotMC](https://www.spigotmc.org/resources/98893/download?version=446910).
+
+**Client 1.17.1:**
+- Download and install Fabric and FabricAPI (I recommend using [CurseForge desktop](https://download.curseforge.com/#download-options)).
+- Download 1.2.2-1.17 version of the MythicKeys mod from [Github releases](https://github.com/ASangarin/MythicKeys/releases/tag/1.17-1.2.2).
+
 # Setup
 BetterBackpacksPro has a command to make the setup process easier for server owners.
 After making sure you meet all requirements from [#What are the requirements?](https://github.com/AlonsoAliaga/BetterBackpacks/wiki/MythicKeys/_edit#what-are-the-requirements) section follow step below:
