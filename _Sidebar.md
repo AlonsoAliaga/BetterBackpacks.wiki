@@ -5,6 +5,7 @@
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/BetterBackpacks/wiki/Commands)
 + [Create new skins](https://github.com/AlonsoAliaga/BetterBackpacks/wiki/Create-new-skins)
++ [MythicKeys (1.16+)](https://github.com/AlonsoAliaga/BetterBackpacks/wiki/Mythic-keys)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83380/)
 + [Premium features list](https://alonsoaliaga.com/BetterBackpacksPro)
