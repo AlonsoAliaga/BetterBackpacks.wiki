@@ -21,12 +21,16 @@ All permissions are customizable.
 **Description:** Open upgrades shop\
 **Permission:** none (configurable)
 
+### /betterbackpacks upgrades \<player> (🔰 PREMIUM ONLY)
+**Description:** Open upgrades shop for player\
+**Permission:** betterbackpacks.admin (configurable)
+
 ### /betterbackpacks shortcuts \<main/backpack/crafting> (🔰 PREMIUM ONLY)
 **Description:** Open main, backpack or crafting shortcut menu\
 **Permission:** none (configurable)
 
-### /betterbackpacks upgrades \<player> (🔰 PREMIUM ONLY)
-**Description:** Open upgrades shop for player\
+### /betterbackpacks shortcuts \<main/backpack/crafting> \<player> (🔰 PREMIUM ONLY)
+**Description:** Open main, backpack or crafting shortcut menu for player\
 **Permission:** betterbackpacks.admin (configurable)
 
 ### /betterbackpacks giveupgrade \<player> \<upgrade-identifier> (🔰 PREMIUM ONLY)
@@ -35,10 +39,6 @@ All permissions are customizable.
 
 ### /betterbackpacks giveskin \<player> \<skin-identifier> (🔰 PREMIUM ONLY)
 **Description:** Gives a player a skin from config file\
-**Permission:** betterbackpacks.admin (configurable)
-
-### /betterbackpacks shortcuts \<main/backpack/crafting> \<player> (🔰 PREMIUM ONLY)
-**Description:** Open main, backpack or crafting shortcut menu for player\
 **Permission:** betterbackpacks.admin (configurable)
 
 ### /betterbackpacks recipe
