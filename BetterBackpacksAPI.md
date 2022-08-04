@@ -64,6 +64,10 @@ When player purchases a skin from skins store.
 ## BackpackUpgradeEvent (🔰 PREMIUM ONLY)
 When player applies an upgrade to a backpack.
 ## BackpackUpgradePurchaseEvent (🔰 PREMIUM ONLY)
-When player purchases an upgrade from upgrade store..
+When player purchases an upgrade from upgrade store.
+## BackpackCraftingTableOpenEvent (🔰 PREMIUM ONLY)
+When player opens portable crafting table. (Backpack with crafting table upgrade)
+## PlayerRegisterEvent (🔰 PREMIUM ONLY)
+When player is registered in database. (New players)
 
 # ⚠ You can use Free version to create addons or add support in your plugin. Free version contains methods and events from Pro version, however they are not used and never fired.
