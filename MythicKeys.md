@@ -1,3 +1,4 @@
+# PENDING TO RELEASE
 ![](https://i.imgur.com/Ca8rnyY.png)
 # What are the requirements?
 These are mandatory requirements, if one of them is missing, feature will **NOT work**.
@@ -5,7 +6,7 @@ These are mandatory requirements, if one of them is missing, feature will **NOT 
 **Server requirements:**
 - Version 1.17 or newer.
 - MythicKeys plugin installed.
-- BetterBackpacks Pro version 1.3-BETA-PRO or newer.\
+- BetterBackpacks Pro version 2.0-BETA-PRO or newer. (Pending)\
   _(Free version is not and will never be supported. This is a Pro exclusive feature.)_
 
 **Clients/players requirements:**
