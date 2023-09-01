@@ -20,11 +20,11 @@ Open unique backpacks GUI for player. Returns false if not success.
 Open upgrades shop GUI for player. Returns false if not success or shop is disabled.
 ## boolean openSkinsShop(Player player) (🔰 PREMIUM ONLY)
 Open skins shop GUI for player. Returns false if not success or shop is disabled.
-## boolean openShortcutsMenu(Player player)  (🔰 PREMIUM ONLY)
+## boolean openShortcutsMenu(Player player)  (🔰 PREMIUM ONLY - PENDING)
 Opens shortcuts menu for player. Returns false if player is not loaded, null or Free version.
-## boolean openBackpackShortcutsMenu(Player player)  (🔰 PREMIUM ONLY)
+## boolean openBackpackShortcutsMenu(Player player)  (🔰 PREMIUM ONLY - PENDING)
 Opens backpacks shortcuts menu for player. Returns false if player is not loaded, null or Free version.
-## boolean openCraftingShortcutsMenu(Player player)  (🔰 PREMIUM ONLY)
+## boolean openCraftingShortcutsMenu(Player player)  (🔰 PREMIUM ONLY - PENDING)
 Opens crafting shortcuts menu for player. Returns false if player is not loaded, null or Free version.
 ## boolean isBackpackItem(ItemStack itemstack)
 Returns if itemstack is a backpack item or not. This ignores corrupted backpacks.
